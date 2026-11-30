@@ -44,7 +44,7 @@ Live numerical status monitoring through KiwisIoT
 
 Project Link
 
-👉 https://www.kiwisiot.com/
+👉 [https://www.kiwisiot.com/](https://www.hackster.io/prakatheesh2105/smart-water-leakage-detection-using-esp8266-kiwisiot-fcf255)
 
 Learn More
 
